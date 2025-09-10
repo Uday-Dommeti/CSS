@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .leftbar{
+            display: inline-block;
+            width: 150px;
+            text-align: center;
+            background-color:rgb(40, 164, 205);
+            color: white;
+            padding: 10px;
+        }
+        .mainbar{
+            display: inline-block;
+            text-align: center;
+            padding: 10px 99px;
+            background-color: rgb(22, 220, 22);
+            color: white;
+            vertical-align: top;
+        }
+        .rightbar{
+            display: inline-block;
+            width: 130px;
+            padding: 10px;
+            background-color: rgba(189, 32, 1, 0.878);
+        }
+        .middle{
+            text-align: center;
+        }
+        .footer{
+            padding: 25px;
+            width: auto;
+            background-color: rgb(54, 44, 44);
+            color: white;
+            text-align: center;
+            margin-top: 10px;
+            font-size: small;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="padding: 30px;text-align: center;color: white;background-color: rgb(54, 44, 44);">Holy Grail Layout (Inline-Block Version)</h1>
+    <div class="middle">
+        <div class="leftbar">
+            <h3>Left Sidebar</h3>
+            <p>Navigation Links,ads,or other supplementary content.This column has a fixd width of 200px</p>
+        </div>
+        <div class="mainbar">
+            <h3>Main Content</h3>
+            <p>This is the primary content area.It expands and contracts to fill the remaining space between the sidebars.Its width is calculated using calc().</p>
+            <p>With 'inline-block',it's hard to make columns truly equal height</p>
+            <p>The source order here is Left,Main,Right.Changing the visual order would be very hard</p>
+        </div>
+        <div class="rightbar">
+            <h3>Rigth Sidebar</h3>
+            <p>Additional information,related articles,or calls to action.This column has a width of 180px </p>
+        </div>
+    </div>
+    <div class="footer">
+        @2025 Inline-Block Holy Grail Demo
+    </div>
+</body>
+</html>
